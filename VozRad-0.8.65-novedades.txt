@@ -1,0 +1,5 @@
+VozRad 0.8.65
+
+• Frases tipo: «➕ Desde la selección» y «➕ Nueva» no guardaban la frase (el menú de plantillas de la 0.8.64 usaba los mismos nombres internos y la frase se escribía en un cuadro oculto). Arreglado; también el buscador de frases.
+• «… punto aparte» ya no recibe un «punto» extra al final (quedaba «.\n.»).
+• Se quitó la corrección aprendida «observa → observan», que cambiaba «se observa» por «se observan».
