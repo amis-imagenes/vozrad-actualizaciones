@@ -1,5 +1,0 @@
-VozRad 0.8.67
-
-• Plantillas: «✎ Editar» abre una ventana grande al centro de la pantalla con la plantilla completa (nombre, modalidad, título, técnica, hallazgos, impresión) para editarla directamente; botones Guardar, Borrar y Cancelar.
-• «Coleciste tectomizado», «Cólicis tectomizado», «Colesis tectomizada»… -> colecistectomizado/a (antes salía «Colitis ncistectomizado»).
-• «…complicación aguda a punto.» ya no deja una «a» suelta al final.
