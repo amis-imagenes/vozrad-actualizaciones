@@ -1,5 +1,0 @@
-VozRad 0.8.66
-
-• Horas: «a las tres y treinta horas», «cero tres dos puntos treinta horas», «3:30 horas» -> 03:30 hrs. Las duraciones no cambian («entre 24 y 48 horas»); «veinticuatro horas» -> 24 horas.
-• «dos puntos» al comienzo o al final de la frase ahora escribe «:» (antes salía «Dos.»), también «dos puntos abre comillas» -> : "
-• Plantillas: botones de modalidad arriba de la lista (TC, RM, RX, ECO… con cuántas hay de cada una); se abre en la modalidad del título del informe. Las plantillas sin título se clasifican por su texto (secuencias→RM, ecogenicidad→ECO…). Botón «✎ Editar» visible en cada plantilla. Angiotac y angiorresonancia se reconocen.

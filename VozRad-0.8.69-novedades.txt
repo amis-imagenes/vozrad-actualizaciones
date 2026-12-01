@@ -1,0 +1,4 @@
+VozRad 0.8.69
+
+• Aviso en el panel cuando un trozo de 5 s o más queda sin texto («⚠ No reconocí nada en 25 s de dictado. Si hablaste, repite esa parte»), para que no se pierda un párrafo sin notarlo.
+• Incluye lo de la 0.8.68: Canary reintenta las frases largas vacías (hasta 40 s) y se guarda su audio para revisar.
