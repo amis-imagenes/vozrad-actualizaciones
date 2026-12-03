@@ -1,0 +1,8 @@
+VozRad 0.8.71
+
+• ~95 correcciones de tu registro del 30-11 al 2-12. Entre ellas, palabras que cambiaban el sentido: onfalitis (salía «encefalitis»), uretra peneana («mediana»), periapendicular («perpendicular»), ateromatosos/ateromatosis, «de adenoma», condroide, língula, feto, opacificación. También próstata, riñón, hematoma, meñique, «hallazgos compatibles», clips, y/o atelectasia, uncovertebral, atlantoaxial, pieloureteral, angiomiolipoma, «, ni …».
+• «apuntó aparte» = punto aparte; «aguda a puntos.» = punto; «punto nuvalínea» = punto nueva línea.
+• «a seis coma cinco.» al final de la frase -> 6,5.
+• Ya no se escriben «Yeah.», «Ooh.», «Ha ha», «A lot of»…
+• Editor de plantillas: si el botón ✎ Editar falla, el panel muestra el motivo y la ventana de iniciar anota «plantillas · …».
+• Preparación para usar un Parakeet entrenado con tu voz (apagado; se activa solo si mejora en las pruebas).

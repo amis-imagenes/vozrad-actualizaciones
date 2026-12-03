@@ -1,4 +1,0 @@
-VozRad 0.8.68
-
-• Frases largas que salían vacías: si Parakeet no entrega texto en una frase de hasta 40 s, ahora se intenta con Canary antes de descartarla (antes solo hasta 12 s).
-• Si una frase de 8 s o más queda sin texto, se guarda su audio para poder revisar qué pasó.
