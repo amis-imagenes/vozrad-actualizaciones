@@ -1,0 +1,6 @@
+VozRad 0.8.72
+
+• Tus palabras entrenadas en Dragon: «aulet» = outlet, «loguenstein» = Löwenstein, alux = hallux, guirsung = Wirsung, pelusidum = pellucidum, Choyerman = Scheuermann, bastrup = Baastrup, paquioni = Pacchioni, cob = Cobb, guiberg = Wiberg, bedekerley = B de Kerley, Greulichipile = Greulich y Pyle, baipass = by-pass, apeguionlateral = AP-lateral, sitat = SIT-TAT, uhache = UH, emeele = ml. Los epónimos quedan con mayúscula.
+• Prueba justa para comparar reconocedores y contextos: la referencia es el informe que firmaste.
+• El contexto radiológico puede sumar los textos de tus años con Dragon (se mide antes de usarlo).
+• Incluye todo lo de la 0.8.71 (~95 correcciones, diagnóstico del botón ✎ Editar).
