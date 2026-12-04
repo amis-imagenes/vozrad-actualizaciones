@@ -1,0 +1,6 @@
+VozRad 0.8.74
+
+• Correcciones de epónimos y clasificaciones que el reconocedor oía mal (prueba de términos raros del 03-12; sirven a todos los radiólogos): Hunt y Hess, Pauwels, Weishaupt, Outerbridge, Neer, Lauge-Hansen, Gustilo y Anderson, Frykman, Ellman, Snyder/SLAP, Atlanta, Bismuth-Corlette, Deauville, Parks, Hawkins, Fahr, Swyer-James, Langerhans. Van atadas a la frase («clasificación de Powell» → Pauwels), así «Powell» o «far» sueltos no se tocan.
+• Palabras: subaracnoidea, manguito rotador, leucomalacia, histiocitosis, reacción perióstica, calcáneo, ganglios basales, hipoecoico.
+• De tu dictado del 04-12: «rama global e interlobar» → lobar e interlobar, «A de no patías» → adenopatías, «Ilear» → hiliar, «ventana aorto pulmón» → aorto-pulmonar, «Oma …» al inicio = coma.
+• Entrenamiento (PC): opción para proteger la capa que decide «no escribir nada» (contra las frases vacías del v7), prueba de términos raros y corpus radiológico externo en el contexto.
