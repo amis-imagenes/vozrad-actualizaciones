@@ -1,0 +1,7 @@
+VozRad 0.8.73
+
+• Plantillas: cada una tiene ✎ Editar y 🗑 Borrar en la lista del panel (borrar pide confirmar con un segundo clic).
+• ✎ Editar abre una ventana flotante propia, encima del RIS: Nombre de la plantilla, Título, Técnica, Hallazgos e Impresión, con Guardar y Limpiar campos (un segundo clic en Limpiar deshace).
+• Puedes DICTAR en esa ventana: clic en el campo o di «campo hallazgos», «campo impresión»… Funcionan «nueva línea», «punto aparte», «deshacer» y «plantilla …» (trae el texto de otra plantilla). Al cerrar la ventana, el dictado vuelve al informe.
+• ➕ Nueva plantilla: crea una desde cero (también dictándola).
+• Si cierras con cambios sin guardar, te pide confirmar.

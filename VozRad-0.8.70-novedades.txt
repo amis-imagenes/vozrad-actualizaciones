@@ -1,4 +1,0 @@
-VozRad 0.8.70
-
-• Números con miles: «mil trescientos dos» o «mil 302» -> 1302, «tres mil cuatrocientos cincuenta» -> 3450; «1.302» -> 1302 (punto de miles). «mil» solo queda en letras.
-• «1302 uh s» -> 1302 UH.
