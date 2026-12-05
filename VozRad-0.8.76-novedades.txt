@@ -1,0 +1,3 @@
+VozRad 0.8.76
+
+• «aparte» suelto = punto aparte: cuando el reconocedor no escribe la palabra «punto» (o la pone como signo), ya no queda «aparte» escrito en el informe. Ejemplos: «Hidronefrosis secundaria. Aparte.», «Colecistitis aguda litiásica aparte», «antecedentes clínicos aparte ateromatosis…», «junto aparte». No toca «aparte de…» ni «por aparte».
