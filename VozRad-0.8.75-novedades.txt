@@ -1,0 +1,5 @@
+VozRad 0.8.75
+
+• 🎓 Entrenar modelo (botón nuevo en el panel): dictas un guion de frases con las palabras que el reconocedor confunde, tomadas de tus propios informes. Cada palabra se pone verde (bien) o roja (mal); hasta 4 intentos por frase y clic en una palabra roja para entrenarla. Lo que dictas en este modo NO va al informe.
+• Cada toma se guarda con su audio y el texto exacto: es el material para entrenar la próxima versión del modelo con tu voz. Con lo que siga fallando se arma el guion siguiente (✨ Guion nuevo).
+• Entrenamiento (PC): corregido el error que hacía empeorar los modelos entrenados (estadísticas BatchNorm).
