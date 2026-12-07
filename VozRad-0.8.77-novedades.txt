@@ -1,0 +1,9 @@
+VozRad 0.8.77
+
+• El motor sabe qué examen estás informando: el panel envía el título del informe con cada frase. En una TC «hipotensa/hipointensa» se escribe hipodensa; en una RM «hipotensa/hipodensa» se escribe hipointensa.
+• Bosniak con su número romano: «Bosniak dos F» = Bosniak IIF, «Bosniak I» ya no pasa a «y», «Bosniac»/«Bosnia» = Bosniak.
+• «9 cm. Puntos se observan» = punto; «cinco común cm» = 5,1 cm; «com otras» = como otras; «inflamatorio o guión infeccioso» = inflamatorio-infeccioso; «Awww» se descarta como ruido.
+• 70 correcciones nuevas: factura→fractura, sesiones→lesiones, plural→pleural, elecciones→colecciones, PACADIEDS→opacidades, «son danazo gástrica»→sonda nasogástrica, «etmoidocion esfenoidal»→etmoido-esfenoidal, «amigas de las paredes»→amígdalas palatinas, «Adeos/Hayazcos»→hallazgos, «guionaponeurótico»→aponeurótico, y otras.
+• Contexto: servidor\contexto_excluir.txt (tuyo, no viene en la actualización) lista palabras de tus informes que revisaste como errores; dejan de contar como vocabulario. Arreglo: el contexto ya puede cambiar una palabra por otra que empieza igual (Bosnia→Bosniak).
+• Modelo entrenado: correcciones propias por modelo y vértebras robustas («L5 guiones e uno» = L5-S1).
+• Opciones de prueba (apagadas por defecto): peso del contexto según la duda del oído, castigo a palabras inexistentes, corrección de pares de palabras.
