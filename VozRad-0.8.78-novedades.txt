@@ -1,0 +1,6 @@
+VozRad 0.8.78
+
+• Correcciones que ya no estropean: el corrector por vocabulario ya no lleva palabras hacia errores de tipeo que aparecen 1–2 veces en tus informes («naterlectasias», «dronquetas», «nacentúa»); entre palabras parecidas elige la que más usas, y no cambia una palabra rara que sí has usado («preuterina»).
+• El contexto prefiere la alternativa que se escribe casi igual: «absedación» → abscedación (antes «alteración»), «hemitóraxo» → hemitórax (antes «hemorrágico»), «hallazg» → hallazgos (antes «hallux»).
+• 22 correcciones nuevas: aterectasias/terectasias → atelectasias, bronquetas → bronquiectasias, «vidrios milidad» → vidrio esmerilado, protestada → próstata, «hto/wto» → UH, «do romano» → II, «arcoscoctales» → arcos costales, «hay un compatibles» → hallazgos compatibles, y otras.
+• Procesamiento del texto unas 20 veces más rápido (las ~1.150 correcciones ya no se recompilan en cada frase), con exactamente el mismo resultado.
