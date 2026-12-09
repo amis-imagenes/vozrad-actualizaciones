@@ -1,0 +1,6 @@
+VozRad 0.8.79
+
+• Niveles vertebrales bien escritos aunque el motor los deje a medias: «C siete guión de uno» → C7-T1, «T12 g L1» → T12-L1, «en de 5-6» → T5-T6, «T8-9» → T8-T9, «L5 - s1» → L5-S1 (dorsales con T). Solo en frases de columna y solo niveles contiguos: «quistes de 2-3 mm» y «C5-7» no cambian. En tus tomas del guion, los niveles mal escritos bajaron de 30 a 15.
+• Decimales dictados con «punto»: «dos punto cero mm» → 2,0 mm.
+• Posición horaria (recto, fístulas): «(hora nueve)» → (hora 9); «entre las horas tres y cinco» → horas 3 y 5. «Una hora después» y «control en dos horas» no cambian.
+• Herramienta de medición de modelos actualizada (uso interno del entrenamiento).
