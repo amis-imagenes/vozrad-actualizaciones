@@ -1,0 +1,4 @@
+VozRad 0.8.80
+
+• SpeechMike en el Mac: al validar en Multiris (la página vuelve al listado) la extensión suelta de inmediato el SpeechMike y su micrófono, para que la página siguiente lo pueda abrir sin desenchufarlo. Si el Mac no lo deja abrir al primer intento, se reintenta solo 4 veces; si aun así no abre, el panel avisa.
+• Incluye todo lo de la 0.8.79: niveles vertebrales, decimales con «punto» y posición horaria (hora 9).
