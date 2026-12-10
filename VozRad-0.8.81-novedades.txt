@@ -1,0 +1,5 @@
+VozRad 0.8.81
+
+• SpeechMike Pro LFH3200 (Mac): «Conectar SpeechMike» siempre abre la lista para elegirlo (si el SpeechMike se reinicia, el Mac pierde el permiso y antes el botón no hacía nada).
+• A ese modelo antiguo ya no se le envían órdenes de luces ni de modo, sospechosas de reiniciarlo al empezar a dictar.
+• Si el SpeechMike se desconecta, el panel lo avisa (y dice si fue mientras dictabas).
