@@ -1,0 +1,6 @@
+VozRad 0.8.83
+
+• «✨ Guion nuevo» arma guiones limpios: las frases de tus informes entran solo si no tienen erratas (palabras raras, pares de palabras poco comunes, una palabra corta que falta o una tilde que falta).
+• Cada guion trae además ~30 frases con medidas y niveles vertebrales bien escritos (dorsales con T, coma decimal, «x»), revisadas por ti.
+• Al armar un guion nuevo se guarda el anterior: ya no se pierde.
+• Armar el guion tarda 1 a 2 minutos (revisa tus informes).
