@@ -1,0 +1,4 @@
+VozRad 0.8.85
+
+• Se borran dos correcciones aprendidas dañinas: «ha» → «cecal» (producía «que cecal disminuido») y «sea» → «ca».
+• Correcciones del turno del 14-12: osteosarcoma; hallazgos patológicos; próstata; sonda nasogástrica; en decúbito; clips de colecistectomía; aparecían.
