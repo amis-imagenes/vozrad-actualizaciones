@@ -1,0 +1,4 @@
+VozRad 0.8.86
+
+• Micrófono abierto sin hoyo: al abrir el micrófono, Chrome dejaba un hoyo de ~50 ms al inicio que en 1 de cada 10 frases cortaba la primera sílaba. Ahora el micrófono queda abierto entre grabaciones (y se abre al cargar el informe), así el inicio de cada frase llega completo.
+• Sin grabar, el audio no se guarda ni se envía (solo 0,3 s en memoria). Se cierra tras 15 min sin grabar, al salir de la página o al probar el micrófono. Chrome muestra el punto rojo mientras está abierto.
