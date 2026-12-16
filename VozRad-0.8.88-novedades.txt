@@ -1,0 +1,4 @@
+VozRad 0.8.88
+
+• Perfil del PC en el Mac: el contexto radiológico también se busca en servidor/contexto, donde lo deja el perfil VozRad-perfil-…-mac.zip (que además trae tu Parakeet entrenado).
+• Correcciones del Mac: colelitiasis, hallazgos, cisura accesoria, vena ácigos, signos de enfermedad pulmonar intersticial, lóbulos superiores.
