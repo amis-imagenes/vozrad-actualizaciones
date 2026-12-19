@@ -1,0 +1,3 @@
+VozRad 0.8.89
+
+• Panel visible con RadPartner: si otra extensión o un panel lateral angosta la página, el panel de VozRad se acomoda dentro de la pantalla (sin perder la posición elegida). Si la página lo saca, vuelve a ponerse; si se abre algo «encima de todo» (diálogo modal o pantalla completa), el panel queda adelante.
