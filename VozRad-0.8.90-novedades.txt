@@ -1,0 +1,4 @@
+VozRad 0.8.90
+
+• Motor Transcribe 2 «SD» OPCIONAL (de prueba, solo PC con Windows + WSL + tarjeta NVIDIA). Se enciende y apaga en ⚙ («Motor Transcribe 2 (prueba)»); viene APAGADO. Encendido, cada frase se reconoce con Transcribe 2; si no está listo, tarda más de 2,5 s o falla, se usa Parakeet. La primera carga tarda ~4–5 min (mientras tanto, Parakeet). Se apaga solo tras 20 min sin dictar y libera la tarjeta. El historial anota qué motor reconoció cada frase y el panel muestra «T2».
+• Con el interruptor apagado, VozRad funciona igual que antes. En el Mac el interruptor aparece deshabilitado.
