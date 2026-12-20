@@ -1,0 +1,3 @@
+VozRad 0.8.91
+
+• Motor Transcribe 2 (prueba): ya no se apaga por dejar de dictar. Encendido en ⚙, queda cargado mientras VozRad esté abierto; se cierra al cerrar «iniciar» (lo detecta en ~3 min y libera la tarjeta) o al apagar el interruptor.
