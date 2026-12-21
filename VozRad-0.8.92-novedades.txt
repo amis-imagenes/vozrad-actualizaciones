@@ -1,0 +1,6 @@
+VozRad 0.8.92
+
+• Transcribe 2 primero (más rápido): con el motor encendido y listo, cada frase se reconoce solo con Transcribe 2; Parakeet entra únicamente si T2 falla o se demora. Antes corrían los dos a la vez y se estorbaban en la tarjeta.
+• El motor ya no se da por «cerrado» cuando solo tarda en contestar.
+• Se borran dos correcciones aprendidas dañinas («tenue» → «tenues», «arco costal» → «arcos costales»).
+• Correcciones del turno del 20-12: atelectasias, uréter, gastrectomía en manga, hernia hiatal, hallazgos, impactaciones mucosas, fibrocicatricial, bronquiectasias, femorotibial, femororrotuliana, grado I, a nivel del, parahiliar, parieto-occipital, senos maxilares, al uréter, íleo, anterolistesis.
