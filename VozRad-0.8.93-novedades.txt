@@ -1,0 +1,5 @@
+VozRad 0.8.93
+
+• Nuevo botón «🔌 Soltar micrófono» en el panel: suelta el micrófono y el SpeechMike para usarlos en Dragon. Para volver a VozRad pulsa «🎙 Retomar micrófono» o «Dictar».
+• Una sola pestaña dicta a la vez: si hay dos pestañas de MultiRis abiertas, graba solo la que estás mirando (antes las frases podían salir repetidas y una pestaña podía seguir grabando sin que lo notaras).
+• Corte por olvido: si el dictado queda encendido 5 minutos sin que toques el SpeechMike, el teclado ni el mouse, se detiene solo y te avisa.
